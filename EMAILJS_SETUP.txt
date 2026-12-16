@@ -1,0 +1,29 @@
+EMAILJS SETUP FOR THE KAKANIN DELICACIES CONTACT PAGE
+
+The contact.html file has been changed from FormSubmit to EmailJS.
+Before the form can send messages, connect your email account and add your EmailJS IDs.
+
+1. Create/sign in to an EmailJS account: https://www.emailjs.com/
+2. In Email Services, connect the Gmail account that should receive messages (for this site, use kakanin915@gmail.com if that is still the correct inbox).
+3. In Email Templates, create a template. Set the recipient/To Email to the inbox that should receive messages.
+4. Use these template variables in the email template:
+   - {{name}}
+   - {{email}}
+   - {{subject}}
+   - {{message}}
+   Suggested subject: New message from kaKANIN website: {{subject}}
+   Suggested body:
+   Name: {{name}}
+   Email: {{email}}
+   Subject: {{subject}}
+   Message: {{message}}
+   Set Reply-To to {{email}} if the template editor offers that field.
+5. Open Account and copy your Public Key. Copy your Service ID from Email Services and your Template ID from Email Templates.
+6. Open contact.html and find these three lines near the bottom:
+   The three IDs have already been entered in contact.html. If you change your EmailJS account later, update those values with the new IDs and keep the quotation marks.
+7. Save contact.html, upload the updated website files to GitHub, then test the live Contact page with a message you can recognize. Check the inbox and Spam folder.
+
+IMPORTANT:
+- Do not put your Gmail password or EmailJS Private Key in the website code.
+- The EmailJS Public Key is intended for browser use. Configure allowed website origins / rate limits in EmailJS where available.
+- The form cannot send until the three IDs are replaced and the EmailJS service/template are configured.
